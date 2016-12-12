@@ -48,7 +48,7 @@ As we are interested in the power that is left in the batteries (and not what is
 Depending the used batteries, the Vin might be higher or lower. In our case, we
 used 4 AA batteries, resulting in a Vmax of 4 * 1.5V = 6V.
 
-![Voltage divider](./adc1.png?raw=true)
+![Voltage divider](/EHCNB/DeBlauweKamp/blob/master/Collector/adc1.png?raw=true)
 
 
 ```
