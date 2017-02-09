@@ -59,3 +59,5 @@ float voltage =  val * (( r1 + r2 ) / r2 ) / 1023;
 Even with high valued resistors, there will be a constant current flow over the
 resistors, which results in loosing power and draining the batteries. Therefor,
 we need to only power the voltage divider, when we want to measure data.
+
+The solution to this is described on http://electronics.stackexchange.com/questions/39412/measure-lithium-ion-battery-voltage-thus-remaining-capacity. 
